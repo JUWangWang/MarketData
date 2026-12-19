@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-19T02:30:10.787034+00:00",
+  "target_date": "2026-12-18",
+  "vix": {
+    "value": 17.39,
+    "prev": 20.38,
+    "chg_abs": -2.99,
+    "chg_pct": -14.6712,
+    "date": "2026-12-18",
+    "source": "yahoo_daily:query2.finance.yahoo.com"
+  },
+  "move": {
+    "value": 87.0404,
+    "prev": 87.84,
+    "chg_abs": -0.799599,
+    "chg_pct": -0.9103,
+    "date": "2026-12-18",
+    "source": "yahoo_daily:query2.finance.yahoo.com"
+  },
+  "y2": {
+    "value": 4.81,
+    "prev": 4.81,
+    "chg_abs": 0.0,
+    "chg_pct": 0.0,
+    "date": "2026-12-18",
+    "source": "treasury_gov"
+  },
+  "y10": {
+    "value": 4.98,
+    "prev": 4.99,
+    "chg_abs": -0.01,
+    "chg_pct": -0.2004,
+    "date": "2026-12-18",
+    "source": "treasury_gov"
+  },
+  "y30": {
+    "value": 5.37,
+    "prev": 5.38,
+    "chg_abs": -0.01,
+    "chg_pct": -0.1859,
+    "date": "2026-12-18",
+    "source": "treasury_gov"
+  },
+  "spread": 17.0,
+  "sox": {
+    "value": 10194.4121,
+    "prev": 10180.0303,
+    "chg_abs": 14.381836,
+    "chg_pct": 0.1413,
+    "date": "2026-12-18",
+    "source": "yahoo_daily:query2.finance.yahoo.com"
+  },
+  "stocks": {
+    "NVDA": {
+      "value": 141.22,
+      "prev": 137.77,
+      "chg_abs": 3.449997,
+      "chg_pct": 2.5042,
+      "date": "2026-12-18",
+      "source": "yahoo_intraday_5m:query2.finance.yahoo.com",
+      "name": "輝達",
+      "emoji": "🟢",
+      "grade": "IG1"
+    },
+    "TSM": {
+      "value": 355.06,
+      "prev": 357.07,
+      "chg_abs": -2.01001,
+      "chg_pct": -0.5629,
+      "date": "2026-12-18",
+      "source": "yahoo_intraday_5m:query2.finance.yahoo.com",
+      "name": "台積電",
+      "emoji": "🔵",
+      "grade": "IG1"
+    },
+    "SMCI": {
+      "value": 26.06,
+      "prev": 25.44,
+      "chg_abs": 0.619999,
+      "chg_pct": 2.4371,
+      "date": "2026-12-18",
+      "source": "yahoo_intraday_5m:query2.finance.yahoo.com",
+      "name": "超微電腦",
+      "emoji": "⚡",
+      "grade": "HY1"
+    },
+    "ARM": {
+      "value": 195.25,
+      "prev": 192.6,
+      "chg_abs": 2.649994,
+      "chg_pct": 1.3759,
+      "date": "2026-12-18",
+      "source": "yahoo_intraday_5m:query2.finance.yahoo.com",
+      "name": "安謀控股",
+      "emoji": "💻",
+      "grade": "IG1"
+    },
+    "TSLA": {
+      "value": 393.33,
+      "prev": 376.03,
+      "chg_abs": 17.299988,
+      "chg_pct": 4.6007,
+      "date": "2026-12-18",
+      "source": "yahoo_intraday_5m:query2.finance.yahoo.com",
+      "name": "特斯拉",
+      "emoji": "🚗",
+      "grade": "IG3"
+    }
+  }
+}
